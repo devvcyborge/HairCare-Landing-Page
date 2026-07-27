@@ -1,0 +1,354 @@
+/*  Section 1 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 60px;
+  height: 80px;
+  background-color: white;
+}
+
+.logo img {
+  width: 90px;
+  height: auto;
+}
+
+.menu {
+  display: flex;
+  gap: 35px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+}
+
+.icons {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.icons img {
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+}
+
+/* SECTION 2 */
+.about {
+  height: 250px;
+  background-image: url("../img/section2\ background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about h1 {
+  color: white;
+  font-size: 60px;
+  font-weight: bold;
+}
+
+/* SECTION 3 */
+
+.who-we-are {
+  padding: 50px;
+  width: 80%;
+  margin: auto;
+}
+
+/* TOP SECTION */
+
+.top-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.text {
+  width: 600px;
+}
+
+.images {
+  width: 500px;
+  position: relative;
+}
+
+.images img:first-child {
+  width: 100%;
+  height: auto;
+}
+
+.small-image {
+  width: 220px;
+  position: absolute;
+  top: 120px;
+  left: -80px;
+}
+
+/* TEXT */
+
+.text h5 {
+  margin-bottom: 15px;
+}
+
+.text h2 {
+  margin-bottom: 25px;
+}
+
+.text p {
+  margin-bottom: 10px;
+  line-height: 25px;
+}
+
+/* BOTTOM SECTION */
+
+.bottom-section {
+  margin-top: 100px;
+  position: relative;
+  text-align: center;
+}
+
+.beautiful {
+  width: 1000px;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  position: relative;
+  top: -180px;
+}
+
+.gallery img:first-child {
+  width: 200px;
+  transform: rotate(-10deg);
+}
+
+.gallery img:last-child {
+  width: 200px;
+  transform: rotate(10deg);
+}
+
+.gallery img.middle {
+  width: 240px;
+  height: 300px;
+  border-radius: 150px;
+  object-fit: cover;
+}
+
+/* SECTON 4 */
+
+.video-section img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  display: block;
+}
+
+/* SECTION 5 */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.services {
+  width: 100%;
+  padding: 80px 100px;
+}
+
+.services-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.services-heading h2 {
+  font-size: 42px;
+  font-weight: normal;
+}
+
+.services-cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 100px;
+}
+
+.card {
+  width: 25%;
+  text-align: center;
+}
+
+.card img {
+  width: 70px;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  margin-bottom: 15px;
+  font-size: 22px;
+  font-weight: normal;
+}
+
+.card p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #555;
+}
+
+/* Meet the Founder */
+
+.founder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 80px;
+  position: relative;
+}
+
+.founder-image {
+  width: 40%;
+  position: relative;
+  z-index: 2;
+}
+
+.founder-image img {
+  width: 100%;
+  display: block;
+}
+
+.founder-text {
+  width: 70%;
+  height: 600px;
+  background-image: url("../img/SEC5bg.jpg");
+  background-size: cover;
+  background-position: center;
+  margin-left: -80px;
+  padding: 150px 80px 80px;
+  text-align: center;
+}
+
+.founder-text h2 {
+  color: white;
+  font-size: 42px;
+  margin-bottom: 30px;
+}
+
+.founder-text p {
+  color: white;
+  font-size: 18px;
+  line-height: 2;
+}
+
+/*  FOOTER  */
+
+footer {
+  background-color: #000;
+  color: #fff;
+  padding-top: 40px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 0 80px 40px;
+}
+
+.contact,
+.footer-logo,
+.shopping {
+  width: 30%;
+}
+
+.contact,
+.footer-logo {
+  border-right: 1px solid #333;
+}
+
+.contact {
+  padding-right: 40px;
+}
+
+.footer-logo {
+  text-align: center;
+  padding-right: 40px;
+}
+
+.shopping {
+  text-align: center;
+}
+
+.contact h3,
+.shopping h3 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  font-weight: normal;
+}
+
+.contact p {
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.footer-logo img {
+  width: 170px;
+}
+
+.social-icons {
+  margin-top: 20px;
+}
+
+.social-icons a {
+  text-decoration: none;
+  margin: 0 8px;
+}
+
+.social-icons img {
+  width: 24px;
+  background: white;
+}
+
+.shopping a {
+  display: block;
+  text-decoration: none;
+  color: white;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.shopping a:hover {
+  color: goldenrod;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  padding: 18px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-bottom p {
+  font-size: 14px;
+  color: #999;
+}
